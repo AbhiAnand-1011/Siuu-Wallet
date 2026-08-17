@@ -1,4 +1,4 @@
-# Siuu Wallet Backend: Zero-Knowledge Privacy Engine
+# Wallet Backend: Zero-Knowledge Privacy Engine
 
 ## Overview
 The Siuu Wallet Backend is a Web3-native cryptographic vault and privacy engine built in Go. Instead of utilizing traditional Web2 account balances, this system implements a strict UTXO (Unspent Transaction Output) model combined with Ed25519 cryptographic signatures. 
